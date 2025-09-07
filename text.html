@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(150deg, rgb(125, 212, 255),rgb(101, 255, 101));
+        }
+        h1{
+            margin: 4rem;
+            font-size: 3rem;
+            font-weight: 900;
+            font-style: oblique;
+            background: url("https://i.pinimg.com/1200x/c6/d6/db/c6d6dbae07ed0d0237d04870640fc38f.jpg");
+            -webkit-background-clip: text;
+            color: transparent;
+            background-size: contain;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun</title>
+</head>
+<body>
+    <h1>Copy this text, paste it in Google, and your future will find you.</h1>
+    <script>
+        document.addEventListener(`copy`,function(event){
+            event.clipboardData.setData(`text/plain`,`https://i.pinimg.com/736x/d3/b5/2a/d3b52a8010cca5d1d85b78d109efe4f4.jpg`);
+            event.preventDefault();
+        });
+    </script>
+</body>
+</html>
